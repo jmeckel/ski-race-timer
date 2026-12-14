@@ -18,22 +18,11 @@ export type FaultType = 'MG' | 'STR' | 'BR';
 
 // Age category for penalty calculation
 export type AgeCategory =
-  | 'U6'
-  | 'U8'
-  | 'U10'
-  | 'U12'
-  | 'U14'
-  | 'U16'
-  | 'masters';
+  'U6' | 'U8' | 'U10' | 'U12' | 'U14' | 'U16' | 'masters';
 
 // Sync status types
 export type SyncStatus =
-  | 'disconnected'
-  | 'connecting'
-  | 'connected'
-  | 'syncing'
-  | 'error'
-  | 'offline';
+  'disconnected' | 'connecting' | 'connected' | 'syncing' | 'error' | 'offline';
 
 // Language types
 export type Language = 'en' | 'de' | 'fr';
@@ -356,12 +345,7 @@ export interface DataSchema {
 
 // Voice mode status indicators
 export type VoiceStatus =
-  | 'inactive'
-  | 'listening'
-  | 'processing'
-  | 'confirming'
-  | 'offline'
-  | 'error';
+  'inactive' | 'listening' | 'processing' | 'confirming' | 'offline' | 'error';
 
 // Voice intent actions
 // Note: 'record_time' removed - voice latency too high for precise timing
