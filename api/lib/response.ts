@@ -8,12 +8,7 @@ import type { VercelRequest, VercelResponse } from './vercelTypes.js';
 
 /** Standard HTTP methods used in API endpoints */
 export type HttpMethod =
-  | 'GET'
-  | 'POST'
-  | 'DELETE'
-  | 'OPTIONS'
-  | 'PUT'
-  | 'PATCH';
+  'GET' | 'POST' | 'DELETE' | 'OPTIONS' | 'PUT' | 'PATCH';
 
 // CORS configuration - use environment variable or default to production domain
 const ALLOWED_ORIGIN: string =

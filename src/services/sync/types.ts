@@ -115,10 +115,7 @@ export const BATTERY_POLLING_CONFIGS: Record<BatteryLevel, PollingConfig> = {
  * Broadcast message types for cross-tab communication
  */
 export type BroadcastMessageType =
-  | 'entry'
-  | 'presence'
-  | 'fault'
-  | 'fault-deleted';
+  'entry' | 'presence' | 'fault' | 'fault-deleted';
 
 export interface BroadcastMessage {
   type: BroadcastMessageType;

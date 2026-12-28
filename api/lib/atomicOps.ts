@@ -26,8 +26,7 @@ interface AtomicAbortOutcome<TResult> {
 
 /** Union of possible outcomes from the update function */
 type AtomicOutcome<TData, TResult> =
-  | AtomicUpdateOutcome<TData, TResult>
-  | AtomicAbortOutcome<TResult>;
+  AtomicUpdateOutcome<TData, TResult> | AtomicAbortOutcome<TResult>;
 
 /** Error result returned when max retries exceeded */
 interface AtomicConflictError {
