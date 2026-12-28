@@ -89,7 +89,7 @@ describe('PullToRefresh Component', () => {
       const indicator = container.querySelector(
         '.pull-indicator',
       ) as HTMLElement;
-      expect(indicator.style.transform).not.toBe('translateY(0)');
+      expect(indicator.style.transform).not.toBe('translateY(0px)');
 
       ptr.destroy();
     });
