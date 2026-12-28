@@ -26,10 +26,7 @@ const listeners = new ListenerManager();
 
 // CustomEvent type declarations for results view
 export type ConfirmModalAction =
-  | 'delete'
-  | 'deleteSelected'
-  | 'clearAll'
-  | 'undoAdd';
+  'delete' | 'deleteSelected' | 'clearAll' | 'undoAdd';
 
 /**
  * Dispatch event to open edit modal for an entry
